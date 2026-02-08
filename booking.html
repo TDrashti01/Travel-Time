@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Time Website</title>
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!-- Devicon CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <!-- BootStrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <nav class="navbar header navbar-expand-lg bg-none fixed-top" data-bs-theme="dark">
+        <div class="container-fluid">
+            <a class="navbar-brand ms-3" href="#">TravelTime</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link mx-2" aria-current="page" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link mx-2" aria-current="page" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" aria-current="page" href="destination.html">Destination</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link mx-2" aria-current="page" href="tours.html">Tours</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link mx-2" aria-current="page" href="gallery.html">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link mx-2" aria-current="page" href="blog.html">Blog</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle mx-2 active text-danger mx-2 fw-bold" href="#" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            More Pages
+                        </a>
+                        <ul class="dropdown-menu option">
+                            <li><a href="destination-details.html">Destination Details</a></li>
+                            <li><a href="tour-details.html">Tour Details</a></li>
+                            <li><a href="booking.html">Booking</a></li>
+                            <li><a href="testimonials.html">Testimonials</a></li>
+                            <li><a href="faq.html">FAQ</a></li>
+                            <li><a href="blog-detail.html">Blog Details</a></li>
+                            <li><a href="terms.html">Terms</a></li>
+                            <li><a href="privacy.html">Privacy</a></li>
+                            <li><a href="404.html">404</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle mx-2 active" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            DropDown
+                        </a>
+                        <ul class="dropdown-menu option">
+                            <li><a href="#">DropDown 1</a></li>
+                            <li><a href="#">DropDown 2</a></li>
+                            <li><a href="#">DropDown 3</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active mx-2" aria-current="page" href="contant.html">Contact</a>
+                    </li>
+                </ul>
+                <button class="btn start bg-danger me-2 px-4" type="submit">Get Started</button>
+            </div>
+        </div>
+    </nav>
+
+
+    <main>
+        <!-- Banner Section -->
+        <section class="banner">
+            <div class="content text-center align-content-center">
+                <div class="container">
+                    <h1 class="fw-bold text-light display-5">Booking</h1>
+
+                    <p class="text-light my-3 mt-4">Esse dolorum voluptatum ullam est sint nemo et est ipsa
+                        porro placeat quibusdam quia assumenda numquam molestias.</p>
+
+                    <a href="#" class="active text-danger fw-medium fs-5"> Home </a> <span
+                        class="fs-5 text-secondary-emphasis fw-bold">/</span> <a href="#"
+                        class="text-light fw-medium fs-5"> Booking</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking Section -->
+        <div class="booking-part">
+            <div class="container py-5">
+                <div class="row g-4">
+
+                    <!-- LEFT FORM -->
+                    <div class="col-lg-8">
+
+                        <!-- Step 1 -->
+                        <div class="card p-4 mb-4 border-0 m-0"
+                            style="background-color: rgba(34, 102, 136, 0.01); box-shadow: 0 0 2px 2px #dedcdca9">
+                            <h4 class="fw-bold mb-0">Step 1: Select Tour & Travel Dates</h4>
+                            <p class="text-secondary fw-medium">Choose your preferred tour package and travel dates</p>
+
+                            <div class="mb-3">
+                                <label class="form-label fw-bold mt-2 ms-2">Tour Package</label>
+                                <select class="form-select py-2 text-dark">
+                                    <option>Choose a tour package</option>
+                                    <option>European Discovery - 10 Days</option>
+                                    <option>Asian Adventure - 14 Days</option>
+                                    <option>African Safari - 12 Days</option>
+                                    <option>South American Explorer - 16 Days</option>
+                                </select>
+                            </div>
+
+                            <div class="row">
+                                <div class="col-md-6 col-12 mb-3">
+                                    <label class="form-label fw-bold mt-2 ms-2">Departure Date</label>
+                                    <input type="date" class="form-control py-2 text-dark ">
+                                </div>
+                                <div class="col-md-6 col-12 mb-3">
+                                    <label class="form-label fw-bold mt-2 ms-2">Return Date</label>
+                                    <input type="date" class="form-control py-2 text-dark ">
+                                </div>
+                            </div>
+
+                            <div class="row">
+                                <div class="col-md-6 col-12 mb-3">
+                                    <label class="form-label fw-bold mt-2 ms-2">Number of Adults</label>
+                                    <select class="form-select py-2 text-dark ">
+                                        <option>1 Adult</option>
+                                        <option>2 Adults</option>
+                                        <option>3 Adults</option>
+                                        <option>4 Adults</option>
+                                        <option>5+ Adults</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-6 col-12 mb-5">
+                                    <label class="form-label fw-bold mt-2 ms-2">Number of Children</label>
+                                    <select class="form-select py-2 text-dark ">
+                                        <option>No Children</option>
+                                        <option>1 Child</option>
+                                        <option>2 Children</option>
+                                        <option>3 Children</option>
+                                        <option>4+ Children</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <hr>
+
+                            <!-- Step: 2 -->
+                            <h4 class="fw-bold mb-0 mt-5">Step 2: Traveler Information</h4>
+                            <p class="text-secondary fw-medium">Please provide details for the primary traveler</p>
+
+                            <div class="row">
+                                <div class="col-md-6 col-12 mb-3">
+                                    <label class="form-label fw-bold mt-2 ms-2">First Name</label>
+                                    <input type="text" class="form-control py-2 text-dark ">
+                                </div>
+                                <div class="col-md-6 col-12 mb-3">
+                                    <label class="form-label fw-bold mt-2 ms-2">Last Name</label>
+                                    <input type="text" class="form-control py-2 text-dark ">
+                                </div>
+                            </div>
+
+                            <div class="row">
+                                <div class="col-md-6 col-12 mb-3">
+                                    <label class="form-label fw-bold mt-2 ms-2">Email Address</label>
+                                    <input type="email" class="form-control py-2 text-dark">
+                                </div>
+                                <div class="col-md-6 col-12 mb-3">
+                                    <label class="form-label fw-bold mt-2 ms-2">Phone Number</label>
+                                    <input type="tel" class="form-control py-2 text-dark">
+                                </div>
+                            </div>
+
+                            <div class="row">
+                                <div class="col-md-6 col-12 mb-3">
+                                    <label class="form-label fw-bold mt-2 ms-2">Nationality</label>
+                                    <select class="form-select py-2 text-dark">
+                                        <option>Select Nationality</option>
+                                        <option>United State</option>
+                                        <option>Canada</option>
+                                        <option>United Kingdom</option>
+                                        <option>Australia</option>
+                                        <option>India</option>
+                                        <option>Germany</option>
+                                        <option>France</option>
+                                        <option>Other</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-6 col-12 mb-3">
+                                    <label class="form-label fw-bold mt-2 ms-2">Passport Number</label>
+                                    <input type="tel" class="form-control py-2 text-dark">
+                                </div>
+                            </div>
+
+                            <div class="mb-5">
+                                <label for="exampleFormControlTextarea1" class="form-label fw-bold mt-2 ms-2">Special
+                                    Requests or Dietary Requirements</label>
+                                <textarea class="form-control" id="exampleFormControlTextarea1" rows="4"
+                                    placeholder="Please let us know about any special requirements ..."></textarea>
+                            </div>
+
+                            <hr>
+
+
+                            <!-- Step: 3 -->
+                            <h4 class="fw-bold mb-0 mt-5">Step 3: Additional Options</h4>
+                            <p class="text-secondary fw-medium mb-5">Enhance your travel experience with these optional
+                                services</p>
+
+                            <div class="addon-card">
+                                <input type="checkbox" class="addon-check">
+                                <div class="addon-content">
+                                    <div class="addon-left">
+                                        <i class="fa-solid fa-shield-heart addon-icon"></i>
+                                        <div>
+                                            <h6>Travel Insurance</h6>
+                                            <p>Comprehensive coverage for your entire trip including medical emergencies
+                                                and trip cancellation.</p>
+                                        </div>
+                                    </div>
+                                    <div class="addon-price">+ $89</div>
+                                </div>
+                            </div>
+
+                            <div class="addon-card active border-danger">
+                                <input type="checkbox" class="addon-check">
+                                <div class="addon-content">
+                                    <div class="addon-left">
+                                        <i class="fa-solid fa-car-rear addon-icon"></i>
+                                        <div>
+                                            <h6>Airport Transfer</h6>
+                                            <p>Private airport pickup and drop-off service for a hassle-free start and
+                                                end to your journey.</p>
+                                        </div>
+                                    </div>
+                                    <div class="addon-price">+ $45</div>
+                                </div>
+                            </div>
+
+                            <div class="addon-card">
+                                <input type="checkbox" class="addon-check">
+                                <div class="addon-content">
+                                    <div class="addon-left">
+                                        <i class="fa-solid fa-building addon-icon"></i>
+                                        <div>
+                                            <h6>Hotel Upgrade</h6>
+                                            <p>Upgrade to premium hotels with better amenities and locations throughout
+                                                your trip.</p>
+                                        </div>
+                                    </div>
+                                    <div class="addon-price">+ $150</div>
+                                </div>
+                            </div>
+
+                            <div class="addon-card mb-5">
+                                <input type="checkbox" class="addon-check">
+                                <div class="addon-content">
+                                    <div class="addon-left">
+                                        <i class="fa-solid fa-id-badge addon-icon"></i>
+                                        <div>
+                                            <h6>Private Guide</h6>
+                                            <p>Personal tour guide for select destinations to provide exclusive insights
+                                                and personalized experience.</p>
+                                        </div>
+                                    </div>
+                                    <div class="addon-price">+ $200</div>
+                                </div>
+                            </div>
+
+                            <hr>
+
+                            <!-- Step: 4 -->
+                            <h4 class="fw-bold mb-0 mt-5">Step 4: Payment Information</h4>
+                            <p class="text-secondary fw-medium mb-5">Secure payment processing with 256-bit SSL
+                                encryption</p>
+
+                            <div class="row g-3 mb-4">
+                                <div class="col-md-4">
+                                    <label class="payment-method active">
+                                        <input type="radio" name="payment" checked>
+                                        <i class="fa-solid fa-credit-card"></i>
+                                        <span>Credit/Debit Card</span>
+                                    </label>
+                                </div>
+
+                                <div class="col-md-4">
+                                    <label class="payment-method">
+                                        <input type="radio" name="payment">
+                                        <i class="fa-brands fa-paypal"></i>
+                                        <span>PayPal</span>
+                                    </label>
+                                </div>
+
+                                <div class="col-md-4">
+                                    <label class="payment-method">
+                                        <input type="radio" name="payment">
+                                        <i class="fa-solid fa-building-columns"></i>
+                                        <span>Bank Transfer</span>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="mb-4">
+                                <label class="form-label fw-bold mt-2 ms-2">Card Number</label>
+                                <input type="text" class="form-control py-2 px-3" placeholder="1234 5678 9012 3456">
+                            </div>
+
+                            <div class="row">
+                                <div class="col-md-8 mb-4">
+                                    <label class="form-label fw-bold mt-2 ms-2">Cardholder Name</label>
+                                    <input type="text" class="form-control py-2 px-3" placeholder="John Doe">
+                                </div>
+                                <div class="col-md-4 mb-4">
+                                    <label class="form-label fw-bold mt-2 ms-2">Expiry Date</label>
+                                    <input type="text" class="form-control py-2 px-3" placeholder="MM/YY">
+                                </div>
+                                <div class="col-md-4 mb-4">
+                                    <label class="form-label fw-bold mt-2 ms-2">CVV</label>
+                                    <input type="text" class="form-control py-2 px-3" placeholder="123">
+                                </div>
+                            </div>
+
+                            <div class="d-flex align-items-center gap-2 text-muted mt-4 mb-5">
+                                <i class="fa-solid fa-shield-heart text-danger fs-5"></i>
+                                <span class="fw-medium text-dark">Your payment information is secure and
+                                    encrypted</span>
+                            </div>
+
+                            <hr>
+
+                            <!-- Step: 5 -->
+                            <h4 class="fw-bold mb-0 mt-5">Step 5: Review & Confirmation</h4>
+                            <p class="text-secondary fw-medium mb-5">Please review your booking details before
+                                confirming</p>
+
+                            <div class="mb-3 form-check custom-check">
+                                <input type="checkbox" class="form-check-input" id="terms">
+                                <label class="form-check-label" for="terms">
+                                    I agree to the
+                                    <a href="#" class="text-danger text-decoration-underline">Terms and Conditions</a>
+                                    and
+                                    <a href="#" class="text-danger text-decoration-underline">Privacy Policy</a>
+                                </label>
+                            </div>
+
+                            <div class="mb-5 form-check custom-check">
+                                <input type="checkbox" class="form-check-input" id="newsletter">
+                                <label class="form-check-label" for="newsletter">
+                                    Subscribe to our newsletter for exclusive travel deals and updates
+                                </label>
+                            </div>
+
+                            <div class="text-center">
+                                <button class="btn complete-btn rounded-5 fw-bold border-0" style="padding: 15px 30px;">
+                                    <i class="fa-regular fa-circle-check me-2"></i>
+                                    Complete Booking
+                                </button>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- RIGHT BOOKING SUMMARY -->
+                    <div class="col-lg-4 col-12 mt-4">
+                        <div class="card p-4 booking-summary border-0" style="background-color: rgba(34, 102, 136, 0.01); 
+                        box-shadow: 0 0 2px 2px #dedcdca9; position: sticky; top: 50px;">
+                            <h5 class="fw-bold mb-3">Booking Summary</h5>
+
+                            <hr>
+
+                            <div class="d-flex my-3">
+                                <img src="images/booking-summary.webp" class="rounded me-3" alt="Booking Summary"
+                                    style="width: 100px; height: 70px;">
+                                <div>
+                                    <h5 class="mb-1">European Discovery</h5>
+                                    <p class="text-muted mb-0">10 Days • 8 Cities</p>
+                                    <small class="text-muted"><i class="fa-solid fa-star text-warning small"></i>
+                                        <i class="fa-solid fa-star text-warning small"></i>
+                                        <i class="fa-solid fa-star text-warning small"></i>
+                                        <i class="fa-solid fa-star text-warning small"></i>
+                                        <i class="fa-solid fa-star-half-stroke text-warning small"></i>
+                                        4.8 (324 reviews)</small>
+                                </div>
+
+                            </div>
+                            <ul class="list-unstyled mt-4">
+                                <li class="d-flex justify-content-between mb-2">
+                                    <span class="text-secondary">Departure Date:</span>
+                                    <strong>March 15, 2024</strong>
+                                </li>
+                                <li class="d-flex justify-content-between mb-2">
+                                    <span class="text-secondary">Insurance</span>
+                                    <strong>March 25, 2024</strong>
+                                </li>
+                                <li class="d-flex justify-content-between mb-2">
+                                    <span class="text-secondary">Airport Transfer</span>
+                                    <strong>2 Adults</strong>
+                                </li>
+                            </ul>
+
+                            <hr>
+
+                            <ul class="list-unstyled">
+                                <h5 class="fw-bold">Price Breakdown</h5>
+                                <li class="d-flex justify-content-between mb-2">
+                                    <span class="text-secondary">Tour Package</span>
+                                    <span class="text-dark fw-medium">$2,980</span>
+                                </li>
+                                <li class="d-flex justify-content-between mb-2">
+                                    <span class="text-secondary">Insurance</span>
+                                    <span class="text-dark fw-medium">$89</span>
+                                </li>
+                                <li class="d-flex justify-content-between mb-2">
+                                    <span class="text-secondary">Airport Transfer</span>
+                                    <span class="text-dark fw-medium">$45</span>
+                                </li>
+                                <li class="d-flex justify-content-between mb-2">
+                                    <span class="text-secondary">Taxes & Fees</span>
+                                    <span class="text-dark fw-medium">$156</span>
+                                </li>
+                            </ul>
+
+                            <hr>
+
+                            <div class="d-flex justify-content-between fs-5 fw-bold">
+                                <span>Total Amount</span>
+                                <span>$3,270</span>
+                            </div>
+
+                            <div>
+                                <p class="small text-secondary ms-3 fw-medium mt-3 mb-2">
+                                    <i class="fa-solid fa-shield-heart me-2 text-danger fs-5"></i> SSL Secured
+                                </p>
+                                <p class="small text-secondary ms-3 fw-medium">
+                                    <i class="fa-solid fa-credit-card me-2 text-danger fs-5 mt-2"></i>
+                                    All major cards accepted
+                                </p>
+                            </div>
+                            <hr>
+
+                            <div>
+                                <span class="fs-5 fw-bold">Need Help?</span>
+                                <p class="text-secondary">Our travel experts are here to assist you</p>
+                                <p class="fw-medium ms-3 mt-3 mb-2">
+                                    <i class="fa-solid fa-phone me-2 text-danger fs-5"></i> +1 (555) 123-4567
+                                </p>
+                                <p class="fw-medium ms-3"><i
+                                        class="fa-solid fa-envelope me-2 text-danger fs-5 mt-2"></i> support@example.com
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+        </div>
+    </main>
+
+
+
+
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row gy-5">
+
+                <!-- BRAND -->
+                <div class="col-lg-4 col-md-6 col-12">
+                    <h3 class="fw-medium mb-3">TravelTime</h3>
+                    <p>
+                        Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae.
+                        Donec velit neque auctor sit amet aliquam.
+                    </p>
+
+                    <h4 class="mt-4 fs-5">Stay Updated</h4>
+                    <form class="newsletter mt-3">
+                        <input type="email" placeholder="Enter your email">
+                        <button><i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+
+                <!-- COMPANY -->
+                <div class="col-lg-2 col-md-6 col-12">
+                    <h5>Company</h5>
+                    <ul class="list mt-4">
+                        <li><a href="#"><i class="fa-solid fa-angle-right my-2 me-2"></i>About</a></li>
+                        <li><a href="#"><i class="fa-solid fa-angle-right my-2 me-2"></i>Careers</a></li>
+                        <li><a href="#"><i class="fa-solid fa-angle-right my-2 me-2"></i>Press</a></li>
+                        <li><a href="#"><i class="fa-solid fa-angle-right my-2 me-2"></i>Blog</a></li>
+                        <li><a href="#"><i class="fa-solid fa-angle-right my-2 me-2"></i>Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- SOLUTIONS -->
+                <div class="col-lg-3 col-md-6 col-12">
+                    <h5>Solutions</h5>
+                    <ul class="list mt-4">
+                        <li><a href="#"><i class="fa-solid fa-angle-right my-2 me-2"></i>Digital Strategy</a></li>
+                        <li><a href="#"><i class="fa-solid fa-angle-right my-2 me-2"></i>Cloud Computing</a></li>
+                        <li><a href="#"><i class="fa-solid fa-angle-right my-2 me-2"></i>Data Analytics</a></li>
+                        <li><a href="#"><i class="fa-solid fa-angle-right my-2 me-2"></i>AI Solutions</a></li>
+                        <li><a href="#"><i class="fa-solid fa-angle-right my-2 me-2"></i>Cybersecurity</a></li>
+                    </ul>
+                </div>
+
+                <!-- CONTACT -->
+                <div class="col-lg-3 col-md-6 col-12">
+                    <h5>Get in Touch</h5>
+
+                    <div class="d-flex align-items-start mt-4">
+                        <div class="contact-icon me-3"><i class="fa-solid fa-location-dot"></i></div>
+                        <p>2847 Maple Avenue<br>Los Angeles, CA 90210<br>United States</p>
+                    </div>
+
+                    <div class="d-flex align-items-center mt-2">
+                        <div class="contact-icon me-3"><i class="fa-solid fa-phone"></i></div>
+                        <p>+1 (555) 987-6543</p>
+                    </div>
+
+                    <div class="d-flex align-items-center mt-2">
+                        <div class="contact-icon me-3"><i class="fa-solid fa-envelope"></i></div>
+                        <p>contact@example.com</p>
+                    </div>
+
+                    <div class="social-icons mt-4">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-x-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <!-- Footer2 Section -->
+    <footer class="footer-bottom">
+        <div class="container">
+            <div class="row align-items-center gy-2">
+
+                <!-- LEFT -->
+                <div class="col-md-6 text-center text-md-start">
+                    © Copyright <strong>MyWebsite</strong> All Rights Reserved
+                </div>
+
+                <!-- RIGHT -->
+                <div class="col-md-6 text-center text-md-end">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                    <div class="designed-by mt-2">
+                        Designed by <span>BootstrapMade</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to top -->
+    <div class="scroll-top" id="scrollTop">
+        <i class="fa-solid fa-arrow-up"></i>
+    </div>
+
+
+    <!-- BootStrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        const scrollBtn = document.getElementById('scrollTop');
+
+        window.addEventListener('scroll', () => {
+            scrollBtn.style.display = window.scrollY > 300 ? 'flex' : 'none';
+        });
+
+        scrollBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+
+</body>
+
+</html>

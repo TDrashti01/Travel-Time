@@ -1,0 +1,1033 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Time Website</title>
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!-- Devicon CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <!-- BootStrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <nav class="navbar header navbar-expand-lg bg-none fixed-top" data-bs-theme="dark">
+        <div class="container-fluid">
+            <a class="navbar-brand ms-3" href="#">TravelTime</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active text-danger mx-2 fw-bold" aria-current="page" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link mx-2" aria-current="page" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link mx-2" aria-current="page" href="destination.html">Destination</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link mx-2" aria-current="page" href="tours.html">Tours</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link mx-2" aria-current="page" href="gallery.html">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link mx-2" aria-current="page" href="blog.html">Blog</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle mx-2 active" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            More Pages
+                        </a>
+                        <ul class="dropdown-menu option">
+                            <li><a href="destination-details.html">Destination Details</a></li>
+                            <li><a href="tour-details.html">Tour Details</a></li>
+                            <li><a href="booking.html">Booking</a></li>
+                            <li><a href="testimonials.html">Testimonials</a></li>
+                            <li><a href="faq.html">FAQ</a></li>
+                            <li><a href="blog-detail.html">Blog Details</a></li>
+                            <li><a href="terms.html">Terms</a></li>
+                            <li><a href="privacy.html">Privacy</a></li>
+                            <li><a href="404.html">404</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle mx-2 active" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            DropDown
+                        </a>
+                        <ul class="dropdown-menu option">
+                            <li><a href="#">DropDown 1</a></li>
+                            <li><a href="#">DropDown 2</a></li>
+                            <li><a href="#">DropDown 3</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active mx-2" aria-current="page" href="contant.html">Contact</a>
+                    </li>
+                </ul>
+                <button class="btn start bg-danger me-2 px-4" type="submit">Get Started</button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+
+        <!-- Banner Section -->
+        <section class="hero-banner">
+            <div class="hero-content">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-5 col-12 mt-md-5 mt-sm-5 mx-4">
+                            <h1 class="fw-bold text-light">Discover the World with Us</h1>
+
+                            <p class="text-light my-3 mt-4">Explore breathtaking destinations and create unforgettable
+                                memories with our expertly crafted tours.</p>
+
+                            <a href="#" class="btn btn-danger mt-4 px-5 py-2 fw-semibold rounded-5 me-2 py-2 fw-bold">
+                                Start Exploring
+                            </a>
+                            <a href="#"
+                                class="btn btn-outline-danger mt-4 px-5 py-2 fw-semibold rounded-5 ms-2 py-2 fw-bold">
+                                View Tours
+                            </a>
+                        </div>
+                        <div class="col-lg-5  mx-4 mt-5 mt-lg-0">
+                            <div class="booking-form">
+                                <form action method="post" class="p-5" data-bs-theme="dark">
+                                    <div class="row gy-3">
+                                        <div class="col-md-12">
+                                            <label class="form-label fw-bold text-light"
+                                                for="destination">Destination</label>
+                                            <input type="text" name="destination" id="destination" class="form-control"
+                                                placeholder="Where do you want to go?" required fdprocessedid="d1lem">
+                                        </div>
+                                    </div>
+                                    <div class="row mt-4">
+                                        <div class="col-md-6">
+                                            <label class="form-label fw-bold text-light" for="check-in">Check In</label>
+                                            <input type="date" name="checkin" id="check-in" class="form-control"
+                                                required>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="form-label fw-bold text-light" for="check-in">Check In</label>
+                                            <input type="date" name="checkin" id="check-in" class="form-control"
+                                                required>
+                                        </div>
+                                    </div>
+                                    <div class="row mt-4">
+                                        <div class="col-md-6">
+                                            <label class="form-label fw-bold text-light" for="check-in">Adults</label>
+                                            <input type="number" name="adults" id="adults" class="form-control" min="1"
+                                                max="20" value="2" required fdprocessedid="c5f0t4">
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="form-label fw-bold text-light"
+                                                for="check-in">Childrens</label>
+                                            <input type="number" name="children" id="children" class="form-control"
+                                                min="0" max="20" value="0" fdprocessedid="249q2">
+                                        </div>
+                                    </div>
+                                    <div class="col-md-12 text-center">
+                                        <button type="submit" class="btn search3 btn-danger fw-medium w-100 mt-4"
+                                            fdprocessedid="hq3evd">Search Tours</button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section class="about my-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-5">
+                        <div class="about-section">
+                            <div class="about-heading">
+                                <span class="about-badge fw-bold mb-2">About Us</span>
+                                <h3>Creating Unforgettable Travel Experiences</h3>
+                            </div>
+                            <div class="about-content">
+                                <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque
+                                    laudantium, totam rem aperiam eaque ipsa quae ab illo inventore veritatis.
+                                </p>
+                                <p>At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium
+                                    voluptatum deleniti atque corrupti quos dolores.
+                                </p>
+                                <div class="about-list">
+                                    <ul class="about-item">
+                                        <li><i class="fa-solid fa-circle-check me-2 fs-5 text-danger my-2"></i> Expert
+                                            local guides in every destination</li>
+                                        <li><i class="fa-solid fa-circle-check me-2 fs-5 text-danger my-2"></i>
+                                            Customized itineraries for every traveler</li>
+                                        <li><i class="fa-solid fa-circle-check me-2 fs-5 text-danger my-2"></i> 24/7
+                                            customer support throughout your journey</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-5">
+                        <div class="position-relative image-box">
+                            <img src="images/showcase-2.webp" class="img-fluid rounded-4 image" alt="Travel Image">
+
+                            <div class="badge-award rounded-2 bg-light shadow-sm">
+                                <div class="d-flex align-items-center gap-2">
+                                    <span class="badge-icon"><i
+                                            class="fa-solid fa-award text-danger fs-3 me-2"></i></span>
+                                    <div>
+                                        <strong>Award Winner</strong>
+                                        <div class="small text-muted">Best Travel Agency 2024</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="badge-rating rounded-2 bg-light shadow-sm">
+                                <div class="d-flex align-items-center gap-2">
+                                    <img src="images/about-badge-1.webp"  alt="Happy Travelers">
+                                    <div>
+                                        <div class="text-warning fs-5">★★★★★ <span
+                                                class="fs-6 ms-2 text-dark fw-bold">4.9/5</span></div>
+                                        <div class="small text-muted">"Amazing experience!"</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section class="why-us my-5">
+            <div class="container">
+                <div class="section-heading text-center">
+                    <span class="section-badge fw-bold">Why Choose Us</span>
+                    <h3 class="fs-2 mt-3 fw-bolder">What Makes Us Different</h3>
+                    <p class="mt-3">Neque porro quisquam est qui dolorem ipsum quia dolor sit amet consectetur adipisci
+                        velit</p>
+                </div>
+
+                <div class="why-us-content mt-5">
+                    <div class="row g-4">
+                        <div class="col-lg-3 col-md-6 col-12">
+                            <div class="why-us-box">
+                                <div class="why-icon">
+                                    <i class="fa-regular fa-compass"></i>
+                                </div>
+                                <h5 class="mt-3">Expert Navigation</h5>
+                                <p>Quis nostrum exercitationem ullam corporis suscipit laboriosam</p>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-3 col-md-6 col-12">
+                            <div class="why-us-box">
+                                <div class="why-icon">
+                                    <i class="fa-solid fa-heart"></i>
+                                </div>
+                                <h5 class="mt-3">Personalized Care</h5>
+                                <p>Excepteur sint occaecat cupidatat non proident sunt in culpa</p>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-3 col-md-6 col-12">
+                            <div class="why-us-box">
+                                <div class="why-icon">
+                                    <i class="fa-solid fa-bolt"></i>
+                                </div>
+                                <h5 class="mt-3">Instant Booking</h5>
+                                <p>Ut enim ad minim veniam quis nostrud exercitation ullamco minim</p>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-3 col-md-6 col-12">
+                            <div class="why-us-box">
+                                <div class="why-icon">
+                                    <i class="fa-solid fa-earth-americas"></i>
+                                </div>
+                                <h5 class="mt-3">Worldwide Coverage</h5>
+                                <p>Duis aute irure dolor in reprehenderit in voluptate velit esse</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Destination Section -->
+        <section class="featured-destinations mb-5">
+            <div class="container section-title">
+                <p class="text-uppercase small text-secondary mb-0 ms-5">Featured Destinations</p>
+                <h4 class="fw-bold ms-5">Check Our Featured Destinations</h4>
+            </div>
+
+            <div class="container mx-auto">
+                <div class="row g-4 my-5 mx-5">
+                    <!-- Card 1 -->
+                    <div class="col-lg-4 col-md-6 col-12 my-4">
+                        <div class="destination-card">
+                            <div class="image-wrapper">
+                                <img src="images/destination-1.webp" alt="Destination" class="img-fluid">
+                                <div class="overlay">
+                                    <div class="badge fw-bold">Popular</div>
+                                </div>
+                            </div>
+                            <div class="content1">
+                                <h5 class="fw-bold">Santorini, Greece</h5>
+                                <p class="small">Experience breathtaking sunsets and pristine white-washed villages
+                                    overlooking the
+                                    azure Aegean Sea.</p>
+                                <div class="features">
+                                    <div class="feature-tag">Romantic</div>
+                                    <div class="feature-tag">Luxury</div>
+                                </div>
+                                <div class="card-footer">
+                                    <div class="tours-count">12 Tours Available</div>
+                                    <a href="#" class="explore-btn1">Explore <i class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="col-lg-4 col-md-6 col-12 my-4">
+                        <div class="destination-card">
+                            <div class="image-wrapper">
+                                <img src="images/destination-2.webp" alt="Destination" class="img-fluid">
+                                <div class="overlay">
+                                    <div class="badge fw-bold">Editor's Pick</div>
+                                </div>
+                            </div>
+                            <div class="content1">
+                                <h5 class="fw-bold">Bali, Indonesia</h5>
+                                <p class="small">Discover tropical paradise with ancient temples, lush rice terraces,
+                                    and world-class
+                                    beaches.</p>
+                                <div class="features">
+                                    <div class="feature-tag">Adventure</div>
+                                    <div class="feature-tag">Culture</div>
+                                </div>
+                                <div class="card-footer">
+                                    <div class="tours-count">18 Tours Available</div>
+                                    <a href="#" class="explore-btn1">Explore <i class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="col-lg-4 col-md-6 col-12 my-4">
+                        <div class="destination-card">
+                            <div class="image-wrapper">
+                                <img src="images/destination-3.webp" alt="Destination" class="img-fluid">
+                                <div class="overlay">
+                                    <div class="badge new fw-bold">New</div>
+                                </div>
+                            </div>
+                            <div class="content1">
+                                <h5 class="fw-bold">Machu Picchu, Peru</h5>
+                                <p class="small">Trek through ancient Incan ruins and witness one of the world's most
+                                    spectacular
+                                    archaeological sites.</p>
+                                <div class="features">
+                                    <div class="feature-tag">Adventure</div>
+                                    <div class="feature-tag">History</div>
+                                </div>
+                                <div class="card-footer">
+                                    <div class="tours-count">8 Tours Available</div>
+                                    <a href="#" class="explore-btn1">Explore <i class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="col-lg-4 col-md-6 col-12 my-4">
+                        <div class="destination-card">
+                            <div class="image-wrapper">
+                                <img src="images/destination-4.webp" alt="Destination" class="img-fluid">
+                            </div>
+                            <div class="content1">
+                                <h5 class="fw-bold">Kyoto, Japan</h5>
+                                <p class="small">Immerse yourself in traditional Japanese culture with beautiful
+                                    temples, gardens, and
+                                    historic districts.</p>
+                                <div class="features">
+                                    <div class="feature-tag">Culture</div>
+                                    <div class="feature-tag">Peaceful</div>
+                                </div>
+                                <div class="card-footer">
+                                    <div class="tours-count">15 Tours Available</div>
+                                    <a href="#" class="explore-btn1">Explore <i class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 5 -->
+                    <div class="col-lg-4 col-md-6 col-12 my-4">
+                        <div class="destination-card">
+                            <div class="image-wrapper">
+                                <img src="images/destination-5.webp" alt="Destination" class="img-fluid">
+                            </div>
+                            <div class="content1">
+                                <h5 class="fw-bold">Swiss Alps, Switzerland</h5>
+                                <p class="small">Adventure awaits in pristine mountain landscapes with world-class
+                                    skiing and hiking
+                                    opportunities.</p>
+                                <div class="features">
+                                    <div class="feature-tag">Adventure</div>
+                                    <div class="feature-tag">Nature</div>
+                                </div>
+                                <div class="card-footer">
+                                    <div class="tours-count">22 Tours Available</div>
+                                    <a href="#" class="explore-btn1">Explore <i class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 6 -->
+                    <div class="col-lg-4 col-md-6 col-12 my-4">
+                        <div class="destination-card">
+                            <div class="image-wrapper">
+                                <img src="images/destination-6.webp" alt="Destination" class="img-fluid">
+                            </div>
+                            <div class="content1">
+                                <h5 class="fw-bold">Maldives</h5>
+                                <p class="small">Escape to paradise with crystal-clear waters, overwater bungalows, and
+                                    unparalleled
+                                    luxury.</p>
+                                <div class="features">
+                                    <div class="feature-tag">Luxury</div>
+                                    <div class="feature-tag">Honeymoon</div>
+                                </div>
+                                <div class="card-footer">
+                                    <div class="tours-count">6 Tours Available</div>
+                                    <a href="#" class="explore-btn1">Explore <i class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Destination About -->
+                <div class="destinations-about col-lg-11 mx-auto">
+                    <div class="row justify-content-center">
+                        <div class="col-lg-8 text-center">
+                            <h3>Can't Decide Where to Go?</h3>
+                            <p class="small mt-3 mx-auto">Our travel experts are here to help you find the perfect
+                                destination based on your
+                                preferences, budget, and travel style.</p>
+                            <div class="da-buttons mt-4">
+                                <a href="#" class="btn btn-danger rounded-5 fw-bold py-2 px-4">View All Destinations</a>
+                                <a href="#" class="btn btn-outline-danger rounded-5 fw-bold py-2 px-4">Talk to
+                                    Expert</a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Tours Section -->
+        <section class="featured-tours mx-5 my-5">
+            <div class="container section-title">
+                <p class="text-uppercase small text-secondary mb-0">Featured Tours</p>
+                <h4 class="fw-bold">Check Our Featured Tours</h4>
+            </div>
+            <div class="container mx-auto my-5">
+                <div class="row g-4">
+
+                    <!-- Card 1 -->
+                    <div class="col-xl-3 col-lg-4 col-md-6 col-12 my-4">
+                        <div class="tour-card">
+                            <img src="images/tour-1.webp" class="img-fluid" alt="Tour Image">
+
+                            <div class="overlay">
+                                <span class="badge best-seller rounded-5 py-2 px-3">BEST SELLER</span>
+                                <span class="price">$3,290</span>
+                                <h4>Alpine Mountain Adventure</h4>
+                                <div class="meta">
+                                    <span><i class="fa-solid fa-calendar-days me-1"></i> 7 Days</span>
+                                    <span><i class="fa-solid fa-location-dot me-1"></i> Switzerland</span>
+                                </div>
+                                <p class="small">
+                                    Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
+                                    veniam quis nostrud.
+                                </p>
+                                <div class="bottom">
+                                    <button class="btn explore-btn rounded-5 py-1 px-3 fw-bold mt-3 small">Explore Tour</button>
+                                    <span class="rating1 mt-3 text-warning"><i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star-half-stroke"></i>
+                                        <span class="text-light fw-bold ms-2">4.7</span></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!-- Card 2 -->
+                    <div class="col-xl-3 col-lg-4 col-md-6 col-12 my-4">
+                        <div class="tour-card">
+                            <img src="images/tour-2.webp" class="img-fluid" alt="Tour Image">
+
+                            <div class="overlay">
+                                <span class="badge best-seller rounded-5 py-2 px-3">Hot Deal</span>
+                                <span class="price">$1,850</span>
+                                <h4>Tropical Island Hopping</h4>
+                                <div class="meta">
+                                    <span><i class="fa-solid fa-calendar-days me-1"></i> 6 Days</span>
+                                    <span><i class="fa-solid fa-location-dot me-1"></i> Philippines</span>
+                                </div>
+                                <p class="small">
+                                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis auctor magna vel risus
+                                    tincidunt consequat.
+                                </p>
+                                <div class="bottom">
+                                    <button class="btn explore-btn rounded-5 py-1 px-3 fw-bold mt-3 small">Explore
+                                        Tour</button>
+                                    <span class="rating1 mt-3 text-warning"><i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i>
+                                        <span class="text-light fw-bold ms-2">4.9</span></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="col-xl-3 col-lg-4 col-md-6 col-12 my-4">
+                        <div class="tour-card">
+                            <img src="images/tour-3.webp" class="img-fluid" alt="Tour Image">
+
+                            <div class="overlay">
+                                <span class="badge best-seller1 rounded-5 py-2 px-3">Cultural</span>
+                                <span class="price">$2,640</span>
+                                <h4>Ancient Cultural Heritage</h4>
+                                <div class="meta">
+                                    <span><i class="fa-solid fa-calendar-days me-1"></i> 9 Days</span>
+                                    <span><i class="fa-solid fa-location-dot me-1"></i> Cambodia</span>
+                                </div>
+                                <p class="small">
+                                    Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia
+                                    curae donec velit neque.
+                                </p>
+                                <div class="bottom">
+                                    <button class="btn explore-btn rounded-5 py-1 px-3 fw-bold mt-3 small">Explore
+                                        Tour</button>
+                                    <span class="rating1 mt-3 text-warning"><i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-regular fa-star"></i>
+                                        <span class="text-light fw-bold ms-2">4.5</span></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="col-xl-3 col-lg-4 col-md-6 col-12 my-4">
+                        <div class="tour-card">
+                            <img src="images/tour-4.webp" class="img-fluid" alt="Tour Image">
+
+                            <div class="overlay">
+                                <span class="badge best-seller rounded-5 py-2 px-3">Limited</span>
+                                <span class="price">$4,120</span>
+                                <h4>Wildlife Safari Experience</h4>
+                                <div class="meta">
+                                    <span><i class="fa-solid fa-calendar-days me-1"></i> 12 Days</span>
+                                    <span><i class="fa-solid fa-location-dot me-1"></i> Kenya</span>
+                                </div>
+                                <p class="small">
+                                    Nulla facilisi morbi tempus iaculis urna id volutpat lacus laoreet non curabitur
+                                    gravida arcu ac tortor.
+                                </p>
+                                <div class="bottom">
+                                    <button class="btn explore-btn rounded-5 py-1 px-3 fw-bold mt-3 small">Explore
+                                        Tour</button>
+                                    <span class="rating1 mt-3 text-warning"><i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i>
+                                        <span class="text-light fw-bold ms-2">4.8</span></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 5 -->
+                    <div class="col-xl-3 col-lg-4 col-md-6 col-12 my-4">
+                        <div class="tour-card">
+                            <img src="images/tour-5.webp" class="img-fluid" alt="Tour Image">
+
+                            <div class="overlay">
+                                <span class="badge best-seller2 rounded-5 py-2 px-3">New Tour</span>
+                                <span class="price">$3,750</span>
+                                <h4>Northern Lights Quest</h4>
+                                <div class="meta">
+                                    <span><i class="fa-solid fa-calendar-days me-1"></i> 8 Days</span>
+                                    <span><i class="fa-solid fa-location-dot me-1"></i> Norway</span>
+                                </div>
+                                <p class="small">
+                                    Fusce ut placerat orci nulla pellentesque dignissim enim sit amet venenatis urna
+                                    cursus eget nunc scelerisque.
+                                </p>
+                                <div class="bottom">
+                                    <button class="btn explore-btn rounded-5 py-1 px-3 fw-bold mt-3 small">Explore
+                                        Tour</button>
+                                    <span class="rating1 mt-3 text-warning"><i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star-half-stroke"></i>
+                                        <span class="text-light fw-bold ms-2">4.6</span></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 6 -->
+                    <div class="col-xl-3 col-lg-4 col-md-6 col-12 my-4">
+                        <div class="tour-card">
+                            <img src="images/tour-6.webp" class="img-fluid" alt="Tour Image">
+
+                            <div class="overlay">
+                                <span class="badge best-seller rounded-5 py-2 px-3">Adventure</span>
+                                <span class="price">$2,180</span>
+                                <h4>Golden Desert Journey</h4>
+                                <div class="meta">
+                                    <span><i class="fa-solid fa-calendar-days me-1"></i> 6 Days</span>
+                                    <span><i class="fa-solid fa-location-dot me-1"></i> Morocco</span>
+                                </div>
+                                <p class="small">
+                                    Mauris blandit aliquet elit eget tincidunt nibh pulvinar a proin gravida hendrerit
+                                    lectus a molestie.
+                                </p>
+                                <div class="bottom">
+                                    <button class="btn explore-btn rounded-5 py-1 px-3 fw-bold mt-3 small">Explore
+                                        Tour</button>
+                                    <span class="rating1 mt-3 text-warning"><i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-regular fa-star"></i>
+                                        <span class="text-light fw-bold ms-2">4.4</span></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 7 -->
+                    <div class="col-xl-3 col-lg-4 col-md-6 col-12 my-4">
+                        <div class="tour-card">
+                            <img src="images/tour-7.webp" class="img-fluid" alt="Tour Image">
+
+                            <div class="overlay">
+                                <span class="badge best-seller3 rounded-5 py-2 px-3">Popular</span>
+                                <span class="price">$1,560</span>
+                                <h4>European City Explorer</h4>
+                                <div class="meta">
+                                    <span><i class="fa-solid fa-calendar-days me-1"></i> 10 Days</span>
+                                    <span><i class="fa-solid fa-location-dot me-1"></i> Europe</span>
+                                </div>
+                                <p class="small">
+                                    Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis
+                                    egestas vestibulum.
+                                </p>
+                                <div class="bottom">
+                                    <button class="btn explore-btn rounded-5 py-1 px-3 fw-bold mt-3 small">Explore
+                                        Tour</button>
+                                    <span class="rating1 mt-3 text-warning"><i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star-half-stroke"></i>
+                                        <span class="text-light fw-bold ms-2">4.7</span></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 8 -->
+                    <div class="col-xl-3 col-lg-4 col-md-6 col-12 my-4">
+                        <div class="tour-card">
+                            <img src="images/tour-8.webp" class="img-fluid" alt="Tour Image">
+
+                            <div class="overlay">
+                                <span class="badge best-seller4 rounded-5 py-2 px-3">Luxury</span>
+                                <span class="price">$5,890</span>
+                                <h4>Coastal Paradise Retreat</h4>
+                                <div class="meta">
+                                    <span><i class="fa-solid fa-calendar-days me-1"></i> 11 Days</span>
+                                    <span><i class="fa-solid fa-location-dot me-1"></i> Maldives</span>
+                                </div>
+                                <p class="small">
+                                    Curabitur arcu erat accumsan id imperdiet et porttitor at sem donec rutrum congue
+                                    leo eget malesuada.
+                                </p>
+                                <div class="bottom">
+                                    <button class="btn explore-btn rounded-5 py-1 px-3 fw-bold mt-3 small">Explore
+                                        Tour</button>
+                                    <span class="rating1 mt-3 text-warning"><i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i>
+                                        <span class="text-light fw-bold ms-2">5.0</span></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center mt-4">
+                    <a href="#" class="discover-btn">Discover More Adventures</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="featured-tours mx-5 my-5">
+            <div class="container section-title">
+                <p class="text-uppercase small text-secondary mb-0">Testimonials</p>
+                <h4 class="fw-bold">What Our Customers Are Saying</h4>
+            </div>
+
+            <div class="container">
+
+                <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+
+                    <div class="carousel-indicators">
+                        <button data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active bg-danger"
+                            aria-current="true" aria-label="Slide 1"></button>
+                        <button data-bs-target="#testimonialCarousel" data-bs-slide-to="1" class="bg-danger"
+                            aria-label="Slide 2"></button>
+                        <button data-bs-target="#testimonialCarousel" data-bs-slide-to="2" class="bg-danger"
+                            aria-label="Slide 3"></button>
+                        <button data-bs-target="#testimonialCarousel" data-bs-slide-to="3" class="bg-danger"
+                            aria-label="Slide 4"></button>
+                    </div>
+
+
+                    <div class="carousel-inner">
+                        <!-- SLIDE 1 -->
+                        <div class="carousel-item active my-5" data-bs-interval="2500">
+                            <div class="row mx-5 justify-content-center g-4">
+                                <div class="col-lg-7 col-12">
+                                    <div class="testimonial-card">
+                                        <p class="text-secondary fw-medium fst-italic">" Proin iaculis purus consequat
+                                            sem
+                                            cure digni ssim donec porttitora
+                                            entum suscipit rhoncus. Accusantium quam, ultricies eget id, aliquam eget
+                                            nibh
+                                            et. Maecen aliquam, risus at semper. "</p>
+                                        <h4 class="fw-bold">Saul Goodman</h4>
+                                        <small class="text-secondary fw-medium">CEO & Founder</small>
+                                        <div class="stars mt-2">
+                                            <i class="fas fa-star"></i> <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i> <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-2 col-12 testimonial-img">
+                                    <img src="images/person-1.webp" class="d-block w-100" alt="User">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- SLIDE 2 -->
+                        <div class="carousel-item my-5" data-bs-interval="2500">
+                            <div class="row mx-5 justify-content-center g-4">
+                                <div class="col-lg-7 col-12">
+                                    <div class="testimonial-card">
+                                        <p class="text-secondary fw-medium fst-italic">" Export tempor illum tamen malis
+                                            malis
+                                            eram quae irure esse labore quem cillum
+                                            quid cillum eram malis quorum velit fore eram velit sunt aliqua noster
+                                            fugiat irure amet legam anim culpa. "</p>
+                                        <h4 class="fw-bold">Sara Wilsson</h4>
+                                        <small class="text-secondary fw-medium">Designer</small>
+                                        <div class="stars mt-2">
+                                            <i class="fas fa-star"></i> <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i> <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-2 col-12 testimonial-img">
+                                    <img src="images/person-2.webp" class="d-block w-100" alt="User">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- SLIDE 3 -->
+                        <div class="carousel-item my-5" data-bs-interval="2500">
+                            <div class="row mx-5 justify-content-center g-4">
+                                <div class="col-lg-7 col-12">
+                                    <div class="testimonial-card">
+                                        <p class="text-secondary fw-medium fst-italic">" Enim nisi quem export duis
+                                            labore
+                                            cillum quae magna enim sint quorum nulla
+                                            quem veniam duis minim tempor labore quem eram duis noster aute amet eram
+                                            fore quis sint minim. "</p>
+                                        <h4 class="fw-bold">Jena Karlis</h4>
+                                        <small class="text-secondary fw-medium">Store Owner</small>
+                                        <div class="stars mt-2">
+                                            <i class="fas fa-star"></i> <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i> <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-2 col-12 testimonial-img">
+                                    <img src="images/person-3.webp" class="d-block w-100" alt="User">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- SLIDE 4 -->
+                        <div class="carousel-item my-5" data-bs-interval="2500">
+                            <div class="row mx-5 justify-content-center g-4">
+                                <div class="col-lg-7 col-12">
+                                    <div class="testimonial-card">
+                                        <p class="text-secondary fw-medium fst-italic">" Fugiat enim eram quae cillum
+                                            dolore
+                                            dolor amet nulla culpa multos export
+                                            minim fugiat minim velit minim dolor enim duis veniam ipsum anim magna sunt
+                                            elit fore quem dolore labore illum veniam. "</p>
+                                        <h4 class="fw-bold">Sara Wilsson</h4>
+                                        <small class="text-secondary fw-medium">Designer</small>
+                                        <div class="stars mt-2">
+                                            <i class="fas fa-star"></i> <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i> <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-2 col-12 testimonial-img">
+                                    <img src="images/person-4.webp" class="d-block w-100" alt="User">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Next Adventure Section -->
+        <section class="travel-section text-center">
+            <div class="container">
+
+                <div class="heading1">
+                    <h1 class="fw-bold mb-3">Ready to Start Your Next Adventure?</h1>
+                    <p class="mb-4 mx-auto">
+                        Discover breathtaking destinations, create unforgettable memories, and explore the world with
+                        our
+                        expertly crafted travel packages. From exotic beaches to mountain peaks, your perfect journey
+                        awaits.
+                    </p>
+
+                    <div class="mb-5">
+                        <a href="#" class="btn btn-light me-2 rounded-5 py-2 px-3 fw-bold explore">Explore
+                            Destinations</a>
+                        <a href="#" class="btn btn-outline-light rounded-5 py-2 px-3 fw-bold">Plan Your Trip</a>
+                    </div>
+                </div>
+
+                <div class="row g-4 mb-5">
+                    <div class="col-lg-3 col-md-6 col-12">
+                        <div class="feature-box">
+                            <i class="fa-solid fa-globe"></i>
+                            <h5 class="mt-3">50+ Destinations</h5>
+                            <p class="small">Explore amazing destinations across all continents</p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6 col-12">
+                        <div class="feature-box">
+                            <i class="fa-solid fa-shield"></i>
+                            <h5 class="mt-3">Safe & Secure</h5>
+                            <p class="small">Travel with confidence with our safety guarantee</p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6 col-12">
+                        <div class="feature-box">
+                            <i class="fa-solid fa-headset"></i>
+                            <h5 class="mt-3">24/7 Support</h5>
+                            <p class="small">Round-the-clock assistance whenever you need it</p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6 col-12">
+                        <div class="feature-box">
+                            <i class="fa-solid fa-percent"></i>
+                            <h5 class="mt-3">Best Prices</h5>
+                            <p class="small">Competitive rates with exclusive deals and offers</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="stats-box">
+                    <div class="row text-center">
+                        <div class="col-lg-3 col-md-6 col-12 my-2">
+                            <div class="stat-number text-light fw-bold fs-1">15000</div>
+                            <div class="stat-text text-secondary fw-medium">HAPPY TRAVELERS</div>
+                        </div>
+                        <div class="col-lg-3 col-md-6 col-12 my-2">
+                            <div class="stat-number text-light fw-bold fs-1">127</div>
+                            <div class="stat-text text-secondary fw-medium">COUNTRIES COVERED</div>
+                        </div>
+                        <div class="col-lg-3 col-md-6 col-12 my-2">
+                            <div class="stat-number text-light fw-bold fs-1">98</div>
+                            <div class="stat-text text-secondary fw-medium">SATISFACTION RATE</div>
+                        </div>
+                        <div class="col-lg-3 col-md-6 col-12 my-2">
+                            <div class="stat-number text-light fw-bold fs-1">12</div>
+                            <div class="stat-text text-secondary fw-medium">YEARS EXPERIENCE</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row gy-5">
+
+                <!-- BRAND -->
+                <div class="col-lg-4 col-md-6 col-12">
+                    <h3 class="fw-medium mb-3">TravelTime</h3>
+                    <p>
+                        Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae.
+                        Donec velit neque auctor sit amet aliquam.
+                    </p>
+
+                    <h4 class="mt-4 fs-5">Stay Updated</h4>
+                    <form class="newsletter mt-3">
+                        <input type="email" placeholder="Enter your email">
+                        <button><i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+
+                <!-- COMPANY -->
+                <div class="col-lg-2 col-md-6 col-12">
+                    <h5>Company</h5>
+                    <ul class="list mt-4">
+                        <li><a href="#"><i class="fa-solid fa-angle-right my-2 me-2"></i>About</a></li>
+                        <li><a href="#"><i class="fa-solid fa-angle-right my-2 me-2"></i>Careers</a></li>
+                        <li><a href="#"><i class="fa-solid fa-angle-right my-2 me-2"></i>Press</a></li>
+                        <li><a href="#"><i class="fa-solid fa-angle-right my-2 me-2"></i>Blog</a></li>
+                        <li><a href="#"><i class="fa-solid fa-angle-right my-2 me-2"></i>Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- SOLUTIONS -->
+                <div class="col-lg-3 col-md-6 col-12">
+                    <h5>Solutions</h5>
+                    <ul class="list mt-4">
+                        <li><a href="#"><i class="fa-solid fa-angle-right my-2 me-2"></i>Digital Strategy</a></li>
+                        <li><a href="#"><i class="fa-solid fa-angle-right my-2 me-2"></i>Cloud Computing</a></li>
+                        <li><a href="#"><i class="fa-solid fa-angle-right my-2 me-2"></i>Data Analytics</a></li>
+                        <li><a href="#"><i class="fa-solid fa-angle-right my-2 me-2"></i>AI Solutions</a></li>
+                        <li><a href="#"><i class="fa-solid fa-angle-right my-2 me-2"></i>Cybersecurity</a></li>
+                    </ul>
+                </div>
+
+                <!-- CONTACT -->
+                <div class="col-lg-3 col-md-6 col-12">
+                    <h5>Get in Touch</h5>
+
+                    <div class="d-flex align-items-start mt-4">
+                        <div class="contact-icon me-3"><i class="fa-solid fa-location-dot"></i></div>
+                        <p>2847 Maple Avenue<br>Los Angeles, CA 90210<br>United States</p>
+                    </div>
+
+                    <div class="d-flex align-items-center mt-2">
+                        <div class="contact-icon me-3"><i class="fa-solid fa-phone"></i></div>
+                        <p>+1 (555) 987-6543</p>
+                    </div>
+
+                    <div class="d-flex align-items-center mt-2">
+                        <div class="contact-icon me-3"><i class="fa-solid fa-envelope"></i></div>
+                        <p>contact@example.com</p>
+                    </div>
+
+                    <div class="social-icons mt-4">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-x-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <!-- Footer2 Section -->
+    <footer class="footer-bottom">
+        <div class="container">
+            <div class="row align-items-center gy-2">
+
+                <!-- LEFT -->
+                <div class="col-md-6 text-center text-md-start">
+                    © Copyright <strong>MyWebsite</strong> All Rights Reserved
+                </div>
+
+                <!-- RIGHT -->
+                <div class="col-md-6 text-center text-md-end">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                    <div class="designed-by mt-2">
+                        Designed by <span>BootstrapMade</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to top -->
+    <div class="scroll-top" id="scrollTop">
+        <i class="fa-solid fa-arrow-up"></i>
+    </div>
+
+
+
+    <!-- BootStrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        const scrollBtn = document.getElementById('scrollTop');
+
+        window.addEventListener('scroll', () => {
+            scrollBtn.style.display = window.scrollY > 300 ? 'flex' : 'none';
+        });
+
+        scrollBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+</body>
+
+</html>
